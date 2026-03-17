@@ -1,0 +1,24 @@
+{
+  "TestU": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-u:access": "Open TestU menu",
+    "test-u:create": "Create TestU related data",
+    "test-u:read": "View TestU related data",
+    "test-u:update": "Update TestU related data",
+    "test-u:delete": "Delete TestU related data"
+  },
+  "settings": {
+    "TestU": {
+      "Enabled": {
+        "title": "TestU Enabled",
+        "description": "TestU Enabled setting"
+      }
+    }
+  }
+}
